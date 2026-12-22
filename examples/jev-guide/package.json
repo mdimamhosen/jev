@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node init && jev mcp dev",
+    "dev": "jev mcp dev",
     "test": "jev mcp test .",
     "lint": "jev mcp lint .",
     "deploy": "npx wrangler deploy"
